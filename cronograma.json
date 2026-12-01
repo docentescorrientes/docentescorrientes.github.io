@@ -121,7 +121,7 @@
     "mes": "12",
     "cronogramas": [
         {
-            "titulo": "Cód. 603 - Plus Unificado",
+            "titulo": "Cód. 603 - PUS Unificado",
             "tipo": "plus unificado",
             "activo": true,
             "dias": [
@@ -152,7 +152,7 @@
             ]
         },
         {
-            "titulo": "Cód. 625 - Plus de Refuerzo y 1/2 Aguinaldo",
+            "titulo": "Cód. 625 - PUS de Refuerzo y 1/2 Aguinaldo",
             "tipo": "plus refuerzo",
             "activo": false,
             "dias": [

@@ -445,6 +445,41 @@
                     </aside>
                 </div>
             </div>
+            <div class="carousel-item payment-banner" style="display: none;">
+                <div class="container">
+                    <div class="row p-5">
+                        <div class="mx-auto col-md-8 col-lg-6 order-lg-last">
+                            <img class="img-fluid" src="./assets/img/banner_cronograma.svg" alt="">
+                        </div>
+                        <div class="col-lg-6 mb-0 d-flex align-items-center">
+                            <div class="text-align-left">
+                                <h1 class="h1 text-success" id="cronograma-main-title-sac"><b>Cronograma</b> de Pagos</h1>
+                                <h3 class="h2" id="cronograma-titulo-sac">Fechas de cobro del mes</h3>
+                                <p>
+                                    Fechas de pago del medio aguinaldo y el PUS extraordinario.
+                                </p>
+                                <div class="table-responsive">
+                                    <table class="table table-sm table-bordered text-center align-middle">
+                                        <thead class="table-success">
+                                            <tr>
+                                                <th>Día</th>
+                                                <th>DNI</th>
+                                                <th>Fecha</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="cronograma-pagos-sac">
+                                            <!-- Se carga dinámicamente desde cronograma.json -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <aside class="carousel-context carousel-context-always">
+                        <p>Medio aguinaldo (SAC) + $200.000 del Plus extraordinario.</p>
+                    </aside>
+                </div>
+            </div>
             <div class="carousel-item active" id="resumen-salarial" data-bs-interval="15000">
                 <div class="container resumen-salarial">
                     <h2 class="h2 text-success">Maestra de grado común</h2>
@@ -1127,6 +1162,7 @@
                 renderizarCronograma(buscarCronograma(arrayData, 'plus unificado'), 'plus-unificado');
                 renderizarCronograma(buscarCronograma(arrayData, 'plus refuerzo'), 'plus-refuerzo');
                 renderizarCronograma(buscarCronograma(arrayData, 'sueldo'), 'sueldo');
+                renderizarCronograma(buscarCronograma(arrayData, '1/2 Aguinaldo + $200.000'), 'sac');
 
                 // Reajustar los indicadores del carrusel
                 const carousel = document.getElementById('template-mo-zay-hero-carousel');

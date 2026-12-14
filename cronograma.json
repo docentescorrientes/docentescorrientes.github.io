@@ -1,230 +1,267 @@
 [
-  {
-    "anio": "2026",
-    "mes": "11",
-    "cronogramas": [
-        {
-            "titulo": "Cód. 603 - Plus Unificado",
-            "tipo": "plus unificado",
-            "activo":true,
-            "dias": [
-                {
-                    "dia": "1°",
-                    "dni": "0 y 1",
-                    "fecha": "05",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "2°",
-                    "dni": "2 y 3",
-                    "fecha": "11",
-                    "fecha_cajeros": "6"
-                },
-                {
-                    "dia": "3°",
-                    "dni": "4 y 5",
-                    "fecha": "12",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "4°",
-                    "dni": "6 y 7",
-                    "fecha": "13",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "5°",
-                    "dni": "8 y 9",
-                    "fecha": "13",
-                    "_fecha_cajeros": ""
-                }
-            ]
-        },
-        {
-            "titulo": "Cód. 625 - Plus de Refuerzo",
-            "tipo": "plus refuerzo",
-            "activo": true,
-            "dias": [
-                {
-                    "dia": "1°",
-                    "dni": "0 y 1",
-                    "fecha": "16",
-                    "fecha_cajeros": "14"
-                },
-                {
-                    "dia": "2°",
-                    "dni": "2 y 3",
-                    "fecha": "17",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "3°",
-                    "dni": "4 y 5",
-                    "fecha": "18",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "4°",
-                    "dni": "6 y 7",
-                    "fecha": "19",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "5°",
-                    "dni": "8 y 9",
-                    "fecha": "20",
-                    "_fecha_cajeros": ""
-                }
-            ]
-        },
-        {
-            "titulo": "Salario Real (sin pluses)",
-            "tipo": "sueldo",
-            "activo": true,
-            "dias": [
-                {
-                    "dia": "1°",
-                    "dni": "0 y 1",
-                    "fecha": "24",
-                    "fecha_cajeros": "21"
-                },
-                {
-                    "dia": "2°",
-                    "dni": "2 y 3",
-                    "fecha": "25",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "3°",
-                    "dni": "4 y 5",
-                    "fecha": "26",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "4°",
-                    "dni": "6 y 7",
-                    "fecha": "27",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "5°",
-                    "dni": "8 y 9",
-                    "fecha": "30",
-                    "fecha_cajeros": "28"
-                }                
-            ]
-        }
+    {
+        "anio": "2026",
+        "mes": "11",
+        "cronogramas": [
+            {
+                "titulo": "Cód. 603 - Plus Unificado",
+                "tipo": "plus unificado",
+                "activo": true,
+                "dias": [
+                    {
+                        "dia": "1°",
+                        "dni": "0 y 1",
+                        "fecha": "05",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "2°",
+                        "dni": "2 y 3",
+                        "fecha": "11",
+                        "fecha_cajeros": "6"
+                    },
+                    {
+                        "dia": "3°",
+                        "dni": "4 y 5",
+                        "fecha": "12",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "4°",
+                        "dni": "6 y 7",
+                        "fecha": "13",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "5°",
+                        "dni": "8 y 9",
+                        "fecha": "13",
+                        "_fecha_cajeros": ""
+                    }
+                ]
+            },
+            {
+                "titulo": "Cód. 625 - Plus de Refuerzo",
+                "tipo": "plus refuerzo",
+                "activo": true,
+                "dias": [
+                    {
+                        "dia": "1°",
+                        "dni": "0 y 1",
+                        "fecha": "16",
+                        "fecha_cajeros": "14"
+                    },
+                    {
+                        "dia": "2°",
+                        "dni": "2 y 3",
+                        "fecha": "17",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "3°",
+                        "dni": "4 y 5",
+                        "fecha": "18",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "4°",
+                        "dni": "6 y 7",
+                        "fecha": "19",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "5°",
+                        "dni": "8 y 9",
+                        "fecha": "20",
+                        "_fecha_cajeros": ""
+                    }
+                ]
+            },
+            {
+                "titulo": "Salario Real (sin pluses)",
+                "tipo": "sueldo",
+                "activo": true,
+                "dias": [
+                    {
+                        "dia": "1°",
+                        "dni": "0 y 1",
+                        "fecha": "24",
+                        "fecha_cajeros": "21"
+                    },
+                    {
+                        "dia": "2°",
+                        "dni": "2 y 3",
+                        "fecha": "25",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "3°",
+                        "dni": "4 y 5",
+                        "fecha": "26",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "4°",
+                        "dni": "6 y 7",
+                        "fecha": "27",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "5°",
+                        "dni": "8 y 9",
+                        "fecha": "30",
+                        "fecha_cajeros": "28"
+                    }
+                ]
+            }
         ]
-  },
-  {
-    "anio": "2026",
-    "mes": "12",
-    "cronogramas": [
-        {
-            "titulo": "Cód. 603 - PUS Unificado",
-            "tipo": "plus unificado",
-            "activo": true,
-            "dias": [
-                {
-                    "dia": "1°",
-                    "dni": "0 y 1",
-                    "fecha": "3",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "2°",
-                    "dni": "2 y 3",
-                    "fecha": "4",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "3°",
-                    "dni": "4, 5, 6 y 7",
-                    "fecha": "9",
-                    "fecha_cajeros": "5"
-                },
-                {
-                    "dia": "4°",
-                    "dni": "8 y 9",
-                    "fecha": "10",
-                    "_fecha_cajeros": ""
-                }
-            ]
-        },
-        {
-            "titulo": "Cód. 625 - PUS de Refuerzo",
-            "tipo": "plus refuerzo",
-            "activo": true,
-            "dias": [
-                {
-                    "dia": "1°",
-                    "dni": "0 y 1",
-                    "fecha": "14",
-                    "fecha_cajeros": "12"
-                },
-                {
-                    "dia": "2°",
-                    "dni": "2 y 3",
-                    "fecha": "14",
-                    "fecha_cajeros": "12"
-                },
-                {
-                    "dia": "3°",
-                    "dni": "4 y 5",
-                    "fecha": "15",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "4°",
-                    "dni": "6 y 7",
-                    "fecha": "16",
-                    "fecha_cajeros": ""
-                },
-                {
-                    "dia": "5°",
-                    "dni": "8 y 9",
-                    "fecha": "17",
-                    "_fecha_cajeros": ""
-                }
-            ]
-        },
-        {
-            "titulo": "Salario Real (sin pluses)",
-            "tipo": "sueldo",
-            "activo": false,
-            "dias": [
-                {
-                    "dia": "1°",
-                    "dni": "0 y 1",
-                    "fecha": "23",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "2°",
-                    "dni": "2 y 3",
-                    "fecha": "24",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "3°",
-                    "dni": "4 y 5",
-                    "fecha": "28",
-                    "_fecha_cajeros": ""
-                },
-                {
-                    "dia": "4°",
-                    "dni": "6 y 7",
-                    "fecha": "29",
-                    "fecha_cajeros": "27"
-                },
-                {
-                    "dia": "5°",
-                    "dni": "8 y 9",
-                    "fecha": "30",
-                    "_fecha_cajeros": ""
-                }                
-            ]
-        }
-    ]
-  }
+    },
+    {
+        "anio": "2026",
+        "mes": "12",
+        "cronogramas": [
+            {
+                "titulo": "Cód. 603 - PUS Unificado",
+                "tipo": "plus unificado",
+                "activo": false,
+                "dias": [
+                    {
+                        "dia": "1°",
+                        "dni": "0 y 1",
+                        "fecha": "3",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "2°",
+                        "dni": "2 y 3",
+                        "fecha": "4",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "3°",
+                        "dni": "4, 5, 6 y 7",
+                        "fecha": "9",
+                        "fecha_cajeros": "5"
+                    },
+                    {
+                        "dia": "4°",
+                        "dni": "8 y 9",
+                        "fecha": "10",
+                        "_fecha_cajeros": ""
+                    }
+                ]
+            },
+            {
+                "titulo": "Cód. 625 - PUS de Refuerzo",
+                "tipo": "plus refuerzo",
+                "activo": true,
+                "dias": [
+                    {
+                        "dia": "1°",
+                        "dni": "0 y 1",
+                        "fecha": "14",
+                        "fecha_cajeros": "12"
+                    },
+                    {
+                        "dia": "2°",
+                        "dni": "2 y 3",
+                        "fecha": "14",
+                        "fecha_cajeros": "12"
+                    },
+                    {
+                        "dia": "3°",
+                        "dni": "4 y 5",
+                        "fecha": "15",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "4°",
+                        "dni": "6 y 7",
+                        "fecha": "16",
+                        "fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "5°",
+                        "dni": "8 y 9",
+                        "fecha": "17",
+                        "_fecha_cajeros": ""
+                    }
+                ]
+            },
+            {
+                "titulo": "SAC Diciembre + 1° Tramo Plus Extraordinario",
+                "tipo": "1/2 Aguinaldo + $200.000",
+                "activo": true,
+                "dias": [
+                    {
+                        "dia": "1°",
+                        "dni": "0 y 1",
+                        "fecha": "18",
+                        "fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "2°",
+                        "dni": "2 y 3",
+                        "fecha": "21",
+                        "fecha_cajeros": "19"
+                    },
+                    {
+                        "dia": "3°",
+                        "dni": "4 y 5",
+                        "fecha": "22",
+                        "fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "4°",
+                        "dni": "6 y 7",
+                        "fecha": "23",
+                        "fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "5°",
+                        "dni": "8 y 9",
+                        "fecha": "23",
+                        "fecha_cajeros": ""
+                    }
+                ]
+            },
+            {
+                "titulo": "Salario Real (sin pluses)",
+                "tipo": "sueldo",
+                "activo": false,
+                "dias": [
+                    {
+                        "dia": "1°",
+                        "dni": "0 y 1",
+                        "fecha": "23",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "2°",
+                        "dni": "2 y 3",
+                        "fecha": "24",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "3°",
+                        "dni": "4 y 5",
+                        "fecha": "28",
+                        "_fecha_cajeros": ""
+                    },
+                    {
+                        "dia": "4°",
+                        "dni": "6 y 7",
+                        "fecha": "29",
+                        "fecha_cajeros": "27"
+                    },
+                    {
+                        "dia": "5°",
+                        "dni": "8 y 9",
+                        "fecha": "30",
+                        "_fecha_cajeros": ""
+                    }
+                ]
+            }
+        ]
+    }
 ]

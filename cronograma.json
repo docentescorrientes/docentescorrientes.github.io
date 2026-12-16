@@ -233,31 +233,31 @@
                     {
                         "dia": "1°",
                         "dni": "0 y 1",
-                        "fecha": "23",
+                        "fecha": "24",
                         "_fecha_cajeros": ""
                     },
                     {
                         "dia": "2°",
                         "dni": "2 y 3",
-                        "fecha": "24",
-                        "_fecha_cajeros": ""
+                        "fecha": "28",
+                        "fecha_cajeros": "25"
                     },
                     {
                         "dia": "3°",
                         "dni": "4 y 5",
-                        "fecha": "28",
+                        "fecha": "29",
                         "_fecha_cajeros": ""
                     },
                     {
                         "dia": "4°",
                         "dni": "6 y 7",
-                        "fecha": "29",
-                        "fecha_cajeros": "27"
+                        "fecha": "30",
+                        "_fecha_cajeros": ""
                     },
                     {
                         "dia": "5°",
                         "dni": "8 y 9",
-                        "fecha": "30",
+                        "fecha": "31",
                         "_fecha_cajeros": ""
                     }
                 ]

@@ -85,10 +85,11 @@ export function calcularSalario(datosFormulario, selectedTextMonth = "") {
     let arrayValorG = new Array(arrayCodigoG.length).fill(0);
 
     // Arreglos para ítems Negros
-    const arrayCodigoN = ["171", "3", "📌"];
+    const arrayCodigoN = ["171", "3", "622", "📌"];
     const arrayNameN = [
         "Compensador Docente Provincial (en dos cargos)",
         "Salario Familiar",
+        "Plus Extraordinario C. 1/3, 2/3 y 3/3 (NR)",
         "∑ Total Ítems en Negro"
     ];
     let arrayValorN = new Array(arrayCodigoN.length).fill(0);
@@ -198,34 +199,47 @@ export function calcularSalario(datosFormulario, selectedTextMonth = "") {
     });
     arrayValorG[5] = sumaTotalG;
 
+    const esSAC = selectedTextMonth === "1° SAC Junio" || selectedTextMonth === "2° SAC Diciembre";
+    const anioNum = Number(year);
+    const mesNum = Number(month);
+    const aplicaPlus622 = (esSAC && selectedTextMonth === "2° SAC Diciembre" && anioNum === 2026)
+        || (!esSAC && anioNum === 2027 && (mesNum === 1 || mesNum === 2));
+    const valorPlus622 = aplicaPlus622
+        ? obtenerValores(year, month, "n").find(item => item.name.startsWith("622 "))?.valor ?? 0
+        : 0;
+    if (aplicaPlus622) {
+        const cuota = esSAC ? "1/3" : mesNum === 1 ? "2/3" : "3/3";
+        arrayNameN[2] = `Plus Extraordinario C. ${cuota} (NR)`;
+    }
+
     arrayValorN = [arrayValor[0]];
     let sumaTotalN = 0;
     for (let i = 1; i < arrayValor.length; i++) {
         sumaTotalN += arrayValor[i];
     }
     arrayValorN.push(sumaTotalN);
-    arrayValorN.push(arrayValorN[0] + arrayValorN[1]);
+    arrayValorN.push(valorPlus622);
+    arrayValorN.push(arrayValorN[0] + arrayValorN[1] + arrayValorN[2]);
 
     const valor603 = arrayValorG[1]; // Plus Unificado Remunerativo (Código 603)
     const valor625 = arrayValorG[2]; // Plus de Refuerzo Remunerativo (Código 625)
 
     // --- Ajustes especiales para SAC Junio y SAC Diciembre ---
-    if (selectedTextMonth === "1° SAC Junio" || selectedTextMonth === "2° SAC Diciembre") {
+    if (esSAC) {
         arrayValorB = arrayValorB.map(valor => valor / 2); // Blancos a la mitad
         arrayValorG = arrayValorG.map(valor => valor / 2); // Grises a la mitad
-        arrayValorN = arrayValorN.map(() => 0);             // Negros en cero
+        arrayValorN = [0, 0, valorPlus622, valorPlus622];
 
         // También reiniciar el auxiliar arrayValor (por seguridad)
         arrayValor = arrayValor.map(() => 0);
     };
 
-    const esSAC = selectedTextMonth === "1° SAC Junio" || selectedTextMonth === "2° SAC Diciembre";
     // La comparación mensual incluye Life y excluye el seguro bancario CNP.
     const descuentos = esSAC ? 0 : obtenerValores(year, month, "d")
         .filter(item => item.name !== "Seguros CNP (Banco Corrientes)")
         .reduce((total, item) => total + item.valor, 0);
     // Mantener el ajuste de un centavo aplicado al total del recibo.
-    const neto = (arrayValorB[5] + arrayValorG[5]) * (1 - DESCUENTO) + arrayValorN[2] - 0.01 + descuentos;
+    const neto = (arrayValorB[5] + arrayValorG[5]) * (1 - DESCUENTO) + arrayValorN[3] - 0.01 + descuentos;
     return {
         year, month, esSAC, neto, valor603, valor625,
         codigos: [...arrayCodigoB, ...arrayCodigoG, ...arrayCodigoN],

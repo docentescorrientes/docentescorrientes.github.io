@@ -84,6 +84,9 @@ aumentos.agregarAumento("3 Ayuda Escolar (marzo)", 2025, 3, 80000, "n"); // Tope
 aumentos.agregarAumento("3 Ayuda Escolar (marzo)", 2026, 3, 30000, "n"); // Tope: hasta un cargo y 2 hijos
 aumentos.agregarAumento("3 Ayuda Escolar (marzo)", 2026, 11, 170000, "n"); // Tope: hasta un cargo y 2 hijos
 
+aumentos.agregarAumento("622 Plus Extraordinario C. 1/3, 2/3 y 3/3 (NR)", 2026, 12, 200000, "n");
+aumentos.agregarAumento("622 Plus Extraordinario C. 1/3, 2/3 y 3/3 (NR)", 2027, 3, -200000, "n");
+
 // Descuentos: cod210SegVida -2163
 aumentos.agregarAumento("210 Seguro de Vida (Life)", 2024, 10, -1553.67, "d"); // Tope: solo un cargo
 aumentos.agregarAumento("210 Seguro de Vida (Life)", 2024, 11, -155.36, "d");

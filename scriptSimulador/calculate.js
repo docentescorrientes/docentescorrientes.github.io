@@ -241,7 +241,7 @@ export function calcularSalario(datosFormulario, selectedTextMonth = "") {
     // Mantener el ajuste de un centavo aplicado al total del recibo.
     const neto = (arrayValorB[5] + arrayValorG[5]) * (1 - DESCUENTO) + arrayValorN[3] - 0.01 + descuentos;
     return {
-        year, month, esSAC, neto, valor603, valor625,
+        year, month, esSAC, neto, valor603, valor625, valorPlus622,
         codigos: [...arrayCodigoB, ...arrayCodigoG, ...arrayCodigoN],
         nombres: [...arrayNameB, ...arrayNameG, ...arrayNameN],
         valores: [...arrayValorB, ...arrayValorG, ...arrayValorN],
@@ -337,7 +337,7 @@ function calcularNegros(year, month, cociente7, cantHijo, cantHijoDisc, cantEsc,
 
 // Función para generar la tabla con Bootstrap 5
 function generarTabla(year, month, datosFormulario, arrayCodigo, arrayNombre, arrayValor, arrayColor, resultado) {
-    const { valor603, valor625 } = resultado;
+    const { valor603, valor625, valorPlus622 } = resultado;
     let datos = arrayCodigo.map((codigo, index) => ({
         codigo,
         nombre: arrayNombre[index],
@@ -455,8 +455,9 @@ function generarTabla(year, month, datosFormulario, arrayCodigo, arrayNombre, ar
             tbody.appendChild(newRow);
 
             if (!resultado.esSAC) {
-                const sumaPlusBruto = valor603 + valor625;
-                const sumaPlusNeto = sumaPlusBruto * 0.75;
+                const plusesRemunerativos = valor603 + valor625;
+                const sumaPlusBruto = plusesRemunerativos + valorPlus622;
+                const sumaPlusNeto = plusesRemunerativos * 0.75 + valorPlus622;
                 const salarioBrutoSinPluses = cod120SegVida + arrayRecuperado[0] - sumaPlusBruto;
                 const salarioNetoSinPluses = cod120SegVida + arrayRecuperado[1] - sumaPlusNeto;
 

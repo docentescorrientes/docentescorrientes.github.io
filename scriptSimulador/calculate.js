@@ -434,15 +434,9 @@ function generarTabla(year, month, datosFormulario, arrayCodigo, arrayNombre, ar
             const segurosD = obtenerValores(year, month, "d");
             let cod120SegVida = segurosD.length > 0 ? segurosD[0].valor : 0;
             let segurosCNPas = segurosD.length > 1 ? segurosD[1].valor : 0;
-            let sumaPlusBruto = valor603 + valor625;
-            let sumaPlusNeto = (valor603 + valor625) * 0.75;
-            // Si el mes es Junio o Diciembre, se ajustan los valores
-            const selectedTextMonth = document.getElementById("month").options[document.getElementById("month").selectedIndex].text;
-            if (selectedTextMonth === "1° SAC Junio" || selectedTextMonth === "2° SAC Diciembre") {
+            if (resultado.esSAC) {
                 cod120SegVida = 0;
                 segurosCNPas = 0;
-                sumaPlusBruto /=2;
-                sumaPlusNeto /=2;
             }
             const storedJSON = document.getElementById("versionH6").getAttribute("data-array");
             // const storedJSON = document.getElementById("versionH6").dataset.array;
@@ -460,27 +454,23 @@ function generarTabla(year, month, datosFormulario, arrayCodigo, arrayNombre, ar
       `;
             tbody.appendChild(newRow);
 
-            // Calcular el salario sin pluses
-            const salarioBrutoSinPluses = cod120SegVida + arrayRecuperado[0] - sumaPlusBruto;
-            const salarioNetoSinPluses = cod120SegVida + arrayRecuperado[1] - sumaPlusNeto;
+            if (!resultado.esSAC) {
+                const sumaPlusBruto = valor603 + valor625;
+                const sumaPlusNeto = sumaPlusBruto * 0.75;
+                const salarioBrutoSinPluses = cod120SegVida + arrayRecuperado[0] - sumaPlusBruto;
+                const salarioNetoSinPluses = cod120SegVida + arrayRecuperado[1] - sumaPlusNeto;
 
-            let textoSalarioSinPluses = "Salario Real (Sin Pluses)";
-            if (selectedTextMonth === "1° SAC Junio") {
-                textoSalarioSinPluses = "SAC- Jun Real (Sin Pluses)";
-            } else if (selectedTextMonth === "2° SAC Diciembre") {
-                textoSalarioSinPluses = "SAC- Dic Real (Sin Pluses)";
+                const newRowSalarioSinPluses = document.createElement("tr");
+                newRowSalarioSinPluses.classList.add("table-success"); // Color secundario
+                newRowSalarioSinPluses.innerHTML = `
+                <td><strong>⚠️</strong></td>
+                <td class="text-start">Salario Real (Sin Pluses)</td>
+                <td>${formatNumero(salarioBrutoSinPluses, "$")}</td>
+                <td>${formatNumero(salarioNetoSinPluses - salarioBrutoSinPluses, "$")}</td>
+                <td class="fw-bold border-2 border-success">${formatNumero(salarioNetoSinPluses, "$")}</td>
+    `;
+                tbody.appendChild(newRowSalarioSinPluses);
             }
-
-            const newRowSalarioSinPluses = document.createElement("tr");
-            newRowSalarioSinPluses.classList.add("table-success"); // Color secundario
-            newRowSalarioSinPluses.innerHTML = `
-            <td><strong>⚠️</strong></td>
-            <td class="text-start">${textoSalarioSinPluses}</td>
-            <td>${formatNumero(salarioBrutoSinPluses, "$")}</td>
-            <td>${formatNumero(salarioNetoSinPluses - salarioBrutoSinPluses, "$")}</td>
-            <td class="fw-bold border-2 border-success">${formatNumero(salarioNetoSinPluses, "$")}</td>
-`;
-            tbody.appendChild(newRowSalarioSinPluses);
 
             // Creamos la nueva fila para el Seguro CNP
             const newRowSeguroCNP = document.createElement("tr");

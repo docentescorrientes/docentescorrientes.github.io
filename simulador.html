@@ -67,6 +67,32 @@
             background-color: #5820d6 !important;
             border-color: #5820d6 !important;
         }
+
+        #acordeonInfo .accordion-button {
+            align-items: flex-start;
+            white-space: normal;
+            text-align: left;
+            line-height: 1.35;
+            overflow-wrap: anywhere;
+        }
+
+        #acordeonInfo .accordion-button>span {
+            flex: 1;
+            min-width: 0;
+        }
+
+        #acordeonInfo .accordion-button::after {
+            flex-shrink: 0;
+            margin-left: 0.75rem;
+        }
+
+        @media (max-width: 575.98px) {
+            #acordeonInfo .accordion-button {
+                font-size: 0.9rem;
+                padding-left: 0.75rem;
+                padding-right: 0.75rem;
+            }
+        }
     </style>
 </head>
 

@@ -1,12 +1,12 @@
 [
     {
-        "anio": "2026",
-        "mes": "11",
+        "anio": "2027",
+        "mes": "01",
         "cronogramas": [
             {
                 "titulo": "Cód. 603 - Plus Unificado",
                 "tipo": "plus unificado",
-                "activo": true,
+                "activo": false,
                 "dias": [
                     {
                         "dia": "1°",
@@ -43,7 +43,7 @@
             {
                 "titulo": "Cód. 625 - Plus de Refuerzo",
                 "tipo": "plus refuerzo",
-                "activo": true,
+                "activo": false,
                 "dias": [
                     {
                         "dia": "1°",
@@ -80,7 +80,7 @@
             {
                 "titulo": "Salario Real (sin pluses)",
                 "tipo": "sueldo",
-                "activo": true,
+                "activo": false,
                 "dias": [
                     {
                         "dia": "1°",
@@ -191,7 +191,7 @@
             {
                 "titulo": "SAC Diciembre + 1° Tramo Plus Extraordinario",
                 "tipo": "1/2 Aguinaldo + $200.000",
-                "activo": true,
+                "activo": false,
                 "dias": [
                     {
                         "dia": "1°",
